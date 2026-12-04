@@ -36,7 +36,7 @@ prompt = ChatPromptTemplate.from_messages([
 
 
 import os
-langchain_api_key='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'
+langchain_api_key=os.getenv('LANGCHAIN_API_KEY')
 langchain_project="testing langsmith"
 
 os.environ['LANGCHAIN_API_KEY']= langchain_api_key
